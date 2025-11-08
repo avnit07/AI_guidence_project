@@ -1,0 +1,18 @@
+# Ignore environment files
+*.env
+Client/.env
+Server/.env
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# Build folders
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
